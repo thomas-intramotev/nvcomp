@@ -35,8 +35,7 @@ ext_modules = [
         include_dirs=include_dirs,
         library_dirs=library_dirs,
         libraries=libraries,
-        extra_compile_args=['-std=c++14'],
-        runtime_library_dirs=[os.path.join(build_dir, 'lib'), os.path.join(build_dir, 'src')], # For runtime linking
+        extra_compile_args=['-std=c++14']
     ),
 ]
 
