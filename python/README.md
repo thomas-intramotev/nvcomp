@@ -1,6 +1,6 @@
-# nvcomp Reference Python Bindings (v2.4)
+# nvcomp Reference Python Bindings (v2.5)
 
-This directory contains Python bindings for the nvcomp (v2.4) library, specifically designed to wrap the **binary-only release** of nvcomp 2.4 (which includes GDeflate and other algorithms as closed-source extensions).
+This directory contains Python bindings for the nvcomp (v2.5) library, specifically designed to wrap the **binary-only release** of nvcomp 2.5 (which includes GDeflate and other algorithms as closed-source extensions).
 
 These bindings provide access to:
 1.  **High-Level C++ API** (NVCompManager).
@@ -10,7 +10,7 @@ These bindings provide access to:
 
 The Python API is largely identical to the v2.2 bindings, with the following backend differences:
 
-1.  **Binary Distribution**: Instead of compiling `nvcomp` from source, these bindings link against the pre-compiled shared libraries (`libnvcomp.so`, `libnvcomp_gdeflate.so`, etc.) provided in the nvcomp 2.4 tarball.
+1.  **Binary Distribution**: Instead of compiling `nvcomp` from source, these bindings link against the pre-compiled shared libraries (`libnvcomp.so`, `libnvcomp_gdeflate.so`, etc.) provided in the nvcomp 2.5 tarball.
 2.  **GDeflate Support**: Full support for the GDeflate algorithm (high-throughput GPU compression) is enabled via the `nvcomp_gdeflate` extension library.
 3.  **Self-Contained Wheel**: The build process (see `build.sh` in parent package) bundles the necessary `.so` files directly into the Python wheel, setting `RPATH=$ORIGIN`. This means `pip install` is all that is needed on the target machine; no separate LD_LIBRARY_PATH configuration is required.
 
@@ -77,7 +77,7 @@ nvcomp_python.batched_gdeflate_compress_async(
 
 ## Build Instructions (Internal)
 
-These bindings are built automatically by the `bake/packages/nvcomp/build.sh` script, which handles fetching the 2.4 binaries and generating the wheel.
+These bindings are built automatically by the `bake/packages/nvcomp/build.sh` script, which handles fetching the 2.5 binaries and generating the wheel.
 
 To build manually:
 1.  Place `libnvcomp.so` and `libnvcomp_gdeflate.so` in the `lib/` folder (or adjacent to `setup.py`).
